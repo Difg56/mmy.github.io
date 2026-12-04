@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ҢҚҢ</title>
+  <style>
+    body {
+      font-family: system-ui, -apple-system, sans-serif;
+      max-width: 960px;
+      margin: 0 auto;
+      padding: 24px;
+      color: #111827;
+      line-height: 1.6;
+    }
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 1px solid #e5e7eb;
+      padding-bottom: 16px;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+    h1 {
+      margin: 0;
+      font-size: 1.75rem;
+    }
+    nav {
+      display: flex;
+      gap: 12px;
+    }
+    button {
+      padding: 8px 14px;
+      border-radius: 6px;
+      border: 1px solid #d1d5db;
+      background: #ffffff;
+      color: #111827;
+      cursor: pointer;
+      font-size: 0.95rem;
+    }
+    button.active {
+      background: #111827;
+      color: #ffffff;
+      border-color: #111827;
+    }
+    main {
+      padding-top: 24px;
+    }
+    .hidden {
+      display: none;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>ҢҚҢ</h1>
+    <nav>
+      <button id="btn-about" type="button" class="active" onclick="showTab('about')">О проекте</button>
+      <button id="btn-contacts" type="button" onclick="showTab('contacts')">Контакты</button>
+    </nav>
+  </header>
+
+  <main>
+    <section id="tab-about">
+      <h2>Добро пожаловать на страницу ҢҚҢ</h2>
+      <p>
+        Это стартовый HTML-шаблон страницы. Сюда можно добавить описание, карточки, списки или форму.
+      </p>
+    </section>
+
+    <section id="tab-contacts" class="hidden">
+      <h2>Контакты</h2>
+      <p>Свяжитесь с нами по электронной почте: info@example.com</p>
+    </section>
+  </main>
+
+  <script>
+    function showTab(tab) {
+      const aboutSection = document.getElementById("tab-about");
+      const contactsSection = document.getElementById("tab-contacts");
+      const btnAbout = document.getElementById("btn-about");
+      const btnContacts = document.getElementById("btn-contacts");
+
+      if (tab === "about") {
+        aboutSection.classList.remove("hidden");
+        contactsSection.classList.add("hidden");
+        btnAbout.classList.add("active");
+        btnContacts.classList.remove("active");
+      } else {
+        aboutSection.classList.add("hidden");
+        contactsSection.classList.remove("hidden");
+        btnContacts.classList.add("active");
+        btnAbout.classList.remove("active");
+      }
+    }
+  </script>
+</body>
+</html>
