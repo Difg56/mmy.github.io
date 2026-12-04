@@ -1,0 +1,218 @@
+* {
+    box-sizing: border-box;
+}
+body {
+    margin: 0;
+    padding: 24px 12px;
+    font-family: Arial, sans-serif;
+    background: #edf1f5;
+    color: #202830;
+}
+
+
+.con {
+    max-width: 580px;
+    margin: auto;
+    padding: 24px;
+    background: white;
+    border-radius: 10px;
+}
+
+h1 {
+    font-size: 26px;
+}
+
+.form-group,
+fieldset {
+    margin: 0 0 18px;
+}
+
+label {
+    display: block;
+    margin-bottom: 7px;
+}
+
+/* поле  */
+input[type="text"],
+input[type="email"],
+select,
+textarea {
+    width: 100%;
+    padding: 10px;
+    border: 2px solid #b8c2ce;
+    border-radius: 6px;
+    font: inherit;
+    background: white;
+    color: inherit;
+}
+
+textarea {
+    resize: vertical;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+    border-color: #2563eb;
+    outline: 2px solid #93b4ff;
+    outline-offset: 2px;
+}
+
+/* ошибка в поле */
+.invalid {
+    border-color: #dc2626 !important;
+}
+
+.valid {
+    border-color: #16803a !important;
+}
+
+.error {
+    display: block;
+    color: #c82020;
+    margin-top: 5px;
+}
+
+.counter,
+.hint {
+    font-size: 14px;
+    color: #55616e;
+}
+
+.counter {
+    margin: 5px 0;
+    text-align: right;
+}
+
+.counter.warning {
+    color: #b85b00;
+}
+
+fieldset {
+    padding: 12px;
+    border: 1px solid #b8c2ce;
+    border-radius: 6px;
+}
+
+.choice {
+    font-weight: normal;
+    line-height: 1.5;
+}
+
+/* кнопки */
+.buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+button {
+    padding: 10px 14px;
+    border: 0;
+    border-radius: 6px;
+    background: #245bc1;
+    color: white;
+    font: inherit;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #19438f;
+}
+
+button:focus-visible {
+    outline: 2px solid #d08000;
+    outline-offset: 3px;
+}
+
+/* оценка */
+.star {
+    padding: 4px;
+    background: transparent;
+    color: #65717d;
+    font-size: 32px;
+}
+
+.star:hover {
+    background: #e2e8f0;
+}
+
+.star.selected {
+    color: #b57600;
+}
+
+#ratingText {
+    margin: 6px 0 0;
+}
+
+/* обращение */
+.card {
+    margin-top: 20px;
+    padding: 16px;
+    border: 2px solid #16803a;
+    border-radius: 6px;
+    overflow-wrap: anywhere;
+}
+
+.card p {
+    white-space: pre-wrap;
+}
+
+.preview {
+    border-color: #245bc1;
+}
+
+/* тема */
+body.dark {
+    background: #151a22;
+    color: #edf1f5;
+}
+
+.dark .container {
+    background: #252e3b;
+}
+
+.dark input[type="text"],
+.dark input[type="email"],
+.dark select,
+.dark textarea {
+    background: #19212d;
+}
+
+.dark .hint,
+.dark .counter {
+    color: #bac6d5;
+}
+
+.dark .error {
+    color: #ff9999;
+}
+
+.dark .counter.warning,
+.dark .star.selected {
+    color: #ffc05a;
+}
+
+.dark button:not(.star) {
+    background: #3b6bcb;
+}
+
+.dark button:not(.star):hover {
+    background: #4b7cdd;
+}
+
+.dark .star:hover {
+    background: #374253;
+}
+
+@media (max-width: 420px) {
+    .container {
+        padding: 16px;
+    }
+
+    h1 {
+        font-size: 23px;
+    }
+
+}
+
