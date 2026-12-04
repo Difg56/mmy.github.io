@@ -1,64 +1,105 @@
-* {
-    box-sizing: border-box;
-}
+
 body {
-    margin: 0;
+    margin:auto;
     padding: 24px 12px;
     font-family: Arial, sans-serif;
-    background: #edf1f5;
-    color: #202830;
+    background: #1f1f1f;
+    color: #3b3b3b;
 }
 
 
 .con {
-    max-width: 580px;
-    margin: auto;
-    padding: 24px;
-    background: white;
+    margin: 0 auto;
+    padding: 30px;
+    background: #1c1c1c;
+    border: 1px solid #1f1f1f;
     border-radius: 10px;
 }
 
 h1 {
     font-size: 26px;
 }
-
-.form-group,
-fieldset {
-    margin: 0 0 18px;
+.pip{
+    font-size: 12px;
+    color: #3e4c5b;
 }
-
+.naz{
+    font-family: Arial, Helvetica, sans-serif;
+    padding: 5px;
+}
 label {
     display: block;
     margin-bottom: 7px;
+    margin-top: 5px;
 }
-
-/* поле  */
 input[type="text"],
 input[type="email"],
 select,
 textarea {
+    text-align: center;
     width: 100%;
     padding: 10px;
     border: 2px solid #b8c2ce;
     border-radius: 6px;
     font: inherit;
-    background: white;
+    background:#cdcdcd;
     color: inherit;
 }
-
-textarea {
-    resize: vertical;
+.vi{
+    border-radius: 10px;
+}
+button{
+    width: 300px;
+     padding: 10px 14px;
+    border: 0;
+    border-radius: 6px;
+    background: #245bc1;
+    color: white;
+    font: inherit;
+    cursor: pointer;
+    align-items:center;
+}
+.stars{
+    text-align: center;
+}
+#ra{
+    text-align: center;
+}
+.buttons{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    font-display: swap;
+    
+}
+.cho{
+    font-weight: normal;
+    line-height: 1.5;
+    text-align: center;
 }
 
-input:focus,
-select:focus,
-textarea:focus {
-    border-color: #2563eb;
-    outline: 2px solid #93b4ff;
-    outline-offset: 2px;
+body.light {
+    background: #c4ccd7;
+    color: #3c3c3c;
 }
 
-/* ошибка в поле */
+.light .con {
+    background: #e8e8e8;
+}
+
+.light input[type="text"],
+.light input[type="email"],
+.light select,
+.light textarea {
+    background: #fefefe;
+}
+.card {
+    margin-top: 20px;
+    padding: 16px;
+    border: 2px solid #16803a;
+    border-radius: 6px;
+    overflow-wrap: anywhere;
+}
 .invalid {
     border-color: #dc2626 !important;
 }
@@ -71,148 +112,5 @@ textarea:focus {
     display: block;
     color: #c82020;
     margin-top: 5px;
-}
-
-.counter,
-.hint {
-    font-size: 14px;
-    color: #55616e;
-}
-
-.counter {
-    margin: 5px 0;
-    text-align: right;
-}
-
-.counter.warning {
-    color: #b85b00;
-}
-
-fieldset {
-    padding: 12px;
-    border: 1px solid #b8c2ce;
-    border-radius: 6px;
-}
-
-.choice {
-    font-weight: normal;
-    line-height: 1.5;
-}
-
-/* кнопки */
-.buttons {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 10px;
-}
-
-button {
-    padding: 10px 14px;
-    border: 0;
-    border-radius: 6px;
-    background: #245bc1;
-    color: white;
-    font: inherit;
-    cursor: pointer;
-}
-
-button:hover {
-    background: #19438f;
-}
-
-button:focus-visible {
-    outline: 2px solid #d08000;
-    outline-offset: 3px;
-}
-
-/* оценка */
-.star {
-    padding: 4px;
-    background: transparent;
-    color: #65717d;
-    font-size: 32px;
-}
-
-.star:hover {
-    background: #e2e8f0;
-}
-
-.star.selected {
-    color: #b57600;
-}
-
-#ratingText {
-    margin: 6px 0 0;
-}
-
-/* обращение */
-.card {
-    margin-top: 20px;
-    padding: 16px;
-    border: 2px solid #16803a;
-    border-radius: 6px;
-    overflow-wrap: anywhere;
-}
-
-.card p {
-    white-space: pre-wrap;
-}
-
-.preview {
-    border-color: #245bc1;
-}
-
-/* тема */
-body.dark {
-    background: #151a22;
-    color: #edf1f5;
-}
-
-.dark .container {
-    background: #252e3b;
-}
-
-.dark input[type="text"],
-.dark input[type="email"],
-.dark select,
-.dark textarea {
-    background: #19212d;
-}
-
-.dark .hint,
-.dark .counter {
-    color: #bac6d5;
-}
-
-.dark .error {
-    color: #ff9999;
-}
-
-.dark .counter.warning,
-.dark .star.selected {
-    color: #ffc05a;
-}
-
-.dark button:not(.star) {
-    background: #3b6bcb;
-}
-
-.dark button:not(.star):hover {
-    background: #4b7cdd;
-}
-
-.dark .star:hover {
-    background: #374253;
-}
-
-@media (max-width: 420px) {
-    .container {
-        padding: 16px;
-    }
-
-    h1 {
-        font-size: 23px;
-    }
-
 }
 
