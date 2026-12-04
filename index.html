@@ -1,31 +1,28 @@
 <!DOCTYPE html>
-<html lang="ru">
+<html lang="en">
 <head>
+    <link rel = "stylesheet" href = "style.css">
+    <script src="script.js" defer></script>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Digital Campus Feedback</title>
-    <link rel="stylesheet" href="css/style.css">
-    <script src="script.js" defer></script>
+    <title>Digital</title>
 </head>
 <body>
-<main class="container">
-    <label class="choice"><input type="checkbox" id="themeToggle"> Тёмная тема</label>
-    <h1>Digital Campus Feedback</h1>
-    <p>Поделитесь своим мнением</p>
-    <p class="hint">Есть идея или обнаружили проблему? Расскажите нам об этом</p>
-
-    <form id="feedbackForm" novalidate>
-        <div class="form-group">
-            <label for="username">Ваше имя *</label>
+    <main class = "con">
+        <label class="scr"><input type = "checkbox"><span class="slider round"></span></label>
+        <h1>Digital Campus Feedback</h1> 
+        <p>Поделись своим мнением</p>
+        <p class="pip">Есть идея или обнаружили проблему? Расскажите нам об этом</p>
+        <div class="naz">
+            <label>Ваше Имя*</label>
             <input type="text" id="username" name="username" placeholder="Введите имя" required aria-describedby="nameError">
             <small class="error" id="nameError"></small>
-        </div>
-        <div class="form-group">
+        </div>  
+<div class="cone">
             <label for="email">Электронная почта *</label>
             <input type="email" id="email" name="email" placeholder="example@mail.com" required aria-describedby="emailError">
-            <small class="error" id="emailError"></small>
         </div>
-        <div class="form-group">
+        <div class="cone">
             <label for="topic">Тема обращения *</label>
             <select id="topic" name="topic" required aria-describedby="topicError">
                 <option value="">Выберите тему</option>
@@ -36,14 +33,14 @@
             </select>
             <small class="error" id="topicError"></small>
         </div>
-        <div class="form-group">
+        <div class="cone">
             <label for="message">Ваше сообщение *</label>
             <textarea id="message" name="message" rows="5"  placeholder="Пишите " required aria-describedby="messageError counter"></textarea>
             <p class="counter" id="counter"><span id="charCount">0</span> / 500 символов</p>
             <small class="error" id="messageError"></small>
         </div>
         <fieldset>
-            <legend>Способ связи</legend>
+            <legend class="vi">Способ связи</legend>
             <label class="choice"><input type="radio" name="contact" value="email" checked> Email </label>
             <label class="choice"><input type="radio" name="contact" value="none"> Не требуется</label>
         </fieldset>
@@ -56,18 +53,17 @@
                 <button type="button" class="star" data-rating="4" aria-label="4 из 5" aria-pressed="false">★</button>
                 <button type="button" class="star" data-rating="5" aria-label="5 из 5" aria-pressed="false">★</button>
             </div>
-            <p id="ratingText" aria-live="polite">Оценка не выбрана</p>
+            <p id="ra" aria-live="polite">Оценка не выбрана</p>
         </fieldset>
-        <div class="form-group">
-            <label class="choice"><input type="checkbox" id="agreement" name="agreement" required aria-describedby="agreementError"> Согласен на обработку данных *</label>
+        <div class="cone">
+            <label class="cho"><input type="checkbox" id="agreement" name="agreement" required aria-describedby="agreementError"> Согласен на обработку данных *</label>
             <small class="error" id="agreementError"></small>
         </div>
         <div class="buttons">
-            <button type="submit">Отправить обращение</button>
-            <button type="button" id="previewButton">Предпросмотр</button>
+            <button type="submit">  Отправить обращение</button>
         </div>
     </form>
-    <div id="result" aria-live="polite"></div>
-</main>
+    </main>
+    
 </body>
 </html>
